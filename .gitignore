@@ -1,0 +1,22 @@
+node_modules
+dist
+coverage
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode
+.idea
+*.swp
+
+# OS
+.DS_Store
+
+# Test artifacts
+playwright-report
+test-results
+.cucumber-cache
+
+# Mongo data (if mounted locally)
+.mongo-data
